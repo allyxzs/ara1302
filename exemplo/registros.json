@@ -1,0 +1,137 @@
+{
+  "collection": "Vila Aurora archive (fictional)",
+  "reference_year": 2026,
+  "records": [
+    {
+      "id": "PH-001",
+      "title": "Mill workers group photo",
+      "year": 1912,
+      "type": "photo",
+      "source": "donation: Silva family",
+      "creator": "unknown",
+      "description": "Workers in front of the steam mill.",
+      "location": "box 1",
+      "condition": "fragile",
+      "digitized": false,
+      "copies": 1,
+      "tags": [
+        "mill",
+        "work"
+      ]
+    },
+    {
+      "id": "LT-014",
+      "title": "Letter from the front",
+      "year": 1917,
+      "type": "letter",
+      "source": "donation: Prado family",
+      "creator": "M. Prado",
+      "description": "Letter home, four pages.",
+      "location": "box 2",
+      "condition": "poor",
+      "digitized": false,
+      "copies": 1,
+      "tags": [
+        "war",
+        "family"
+      ]
+    },
+    {
+      "id": "MP-003",
+      "title": "Town plan",
+      "year": 1890,
+      "type": "map",
+      "source": "municipal transfer",
+      "creator": "survey office",
+      "description": "Cadastral plan, linen backed.",
+      "location": "drawer A",
+      "condition": "fair",
+      "digitized": true,
+      "copies": 2,
+      "tags": [
+        "town",
+        "land"
+      ]
+    },
+    {
+      "id": "NW-220",
+      "title": "Gazeta do Rio, first issue",
+      "year": 1901,
+      "type": "newspaper",
+      "source": "library exchange",
+      "creator": "Gazeta do Rio",
+      "description": "First issue, complete.",
+      "location": "box 5",
+      "condition": "fair",
+      "digitized": true,
+      "copies": 3,
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "OR-009",
+      "title": "Oral history: ferry keeper",
+      "year": 1984,
+      "type": "audio",
+      "source": "recorded by archive",
+      "creator": "J. Ramos",
+      "description": "Cassette interview, 62 minutes.",
+      "location": "shelf C",
+      "condition": "poor",
+      "digitized": false,
+      "copies": 1,
+      "tags": [
+        "river",
+        "oral"
+      ]
+    },
+    {
+      "id": "PH-002",
+      "title": "Market square postcard",
+      "year": 1928,
+      "type": "photo",
+      "source": "purchase",
+      "creator": "Foto Central",
+      "description": "Hand-coloured postcard.",
+      "location": "box 1",
+      "condition": "good",
+      "digitized": true,
+      "copies": 2,
+      "tags": [
+        "market"
+      ]
+    },
+    {
+      "id": "PH-003",
+      "title": "Market square postcard",
+      "year": 1928,
+      "type": "photo",
+      "source": "",
+      "creator": "",
+      "description": "",
+      "location": "",
+      "condition": "good",
+      "digitized": false,
+      "copies": 1,
+      "tags": []
+    },
+    {
+      "id": "DC-031",
+      "title": "Railway union minute book",
+      "year": 1933,
+      "type": "document",
+      "source": "union donation",
+      "creator": "railway union",
+      "description": "Minutes 1933-1941.",
+      "location": "box 7",
+      "condition": "fragile",
+      "digitized": false,
+      "copies": 1,
+      "tags": [
+        "railway",
+        "work"
+      ]
+    }
+  ]
+}
